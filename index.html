@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OHS NJROTC Community Service Hub</title>
+    <style>
+        :root {
+            --ohs-orange: #FF6600;
+            --ohs-dark: #222222;
+            --ohs-white: #ffffff;
+            --ohs-gray: #f4f4f4;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            background-color: var(--ohs-gray);
+            color: var(--ohs-dark);
+        }
+        header {
+            background-color: var(--ohs-orange);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 8px solid var(--ohs-dark);
+        }
+        .logo-placeholder {
+            width: 90px;
+            height: 90px;
+            background-color: white;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid var(--ohs-dark);
+        }
+        nav {
+            background: var(--ohs-dark);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            border-bottom: 3px solid var(--ohs-orange);
+            padding-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .section {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        /* Grid Layouts */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        /* Hall of Fame */
+        .hof-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 15px;
+        }
+        .hof-card {
+            text-align: center;
+            padding: 15px;
+            background: var(--ohs-gray);
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+        .hof-img {
+            width: 100px;
+            height: 100px;
+            background: #ccc;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+            overflow: hidden;
+            border: 3px solid var(--ohs-orange);
+        }
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: var(--ohs-orange);
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .btn:hover { background: var(--ohs-dark); }
+        
+        .event-item {
+            padding: 15px;
+            border-left: 5px solid var(--ohs-orange);
+            background: #fff;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-placeholder">
+        <img src="https://via.placeholder.com/90?text=LOGO" alt="NJROTC Logo" style="width:70%;">
+    </div>
+    <h1 style="margin:0; font-size: 2.5rem;">OHS NJROTC Community Service Hub</h1>
+    <p style="margin:10px 0 0; font-size: 1.2rem; letter-spacing: 2px;">HONOR, COURAGE, COMMITMENT</p>
+</header>
+
+<nav>
+    DASHBOARD | HALL OF FAME | CALENDAR | REPORTS | CHIEF'S CORNER
+</nav>
+
+<div class="container">
+
+    <div class="section" style="border-top: 10px solid var(--ohs-dark);">
+        <h2>Chief's Corner</h2>
+        <p>Welcome to the Community Service Division. My mission as Chief is to bridge the gap between our cadet body and our community through data-driven leadership. By tracking our impact, we don't just serve—we lead.</p>
+        <div style="background: #fff8f0; padding: 15px; border-radius: 8px; border: 1px dashed var(--ohs-orange);">
+            <strong>Current Note:</strong> Ensure all Google Forms are submitted within 24 hours of event completion for accurate reporting.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Latest Bi-Weekly Reports</h2>
+        <p>These reports help our instructors identify driven cadets and ensure everyone has the opportunity to succeed.</p>
+        <div class="event-item">
+            <div><strong>Report Period: May 1 - May 14</strong><br><small>Status: Finalized</small></div>
+            <a href="#" class="btn">View Report</a>
+        </div>
+        <div class="event-item">
+            <div><strong>Report Period: April 15 - April 30</strong><br><small>Status: Archived</small></div>
+            <a href="#" class="btn">View Report</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Event Calendar & Sign-Ups</h2>
+        <p>Click the links below to register for upcoming service operations.</p>
+        
+        <div class="event-item">
+            <div><strong>Memorial Day Flag Placement</strong><br>May 24 | 0800 - 1200 | Uniform: NWU</div>
+            <a href="https://docs.google.com/forms/your-link" class="btn">Sign Up</a>
+        </div>
+        
+        <div class="event-item">
+            <div><strong>Orange Community Clean-Up</strong><br>June 05 | 0900 - 1300 | Uniform: Unit T-Shirt</div>
+            <a href="https://docs.google.com/forms/your-link" class="btn">Sign Up</a>
+        </div>
+
+        <div class="event-item">
+            <div><strong>School Spirit Night Support</strong><br>June 12 | 1700 - 2000 | Uniform: NSU</div>
+            <a href="https://docs.google.com/forms/your-link" class="btn">Sign Up</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Service Hall of Fame</h2>
+        <p>Recognizing the top 7 cadets with the highest community service engagement.</p>
+        <div class="hof-grid">
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Alpha</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">12 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Bravo</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">10 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Charlie</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">9 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Alpha</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">8 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Delta</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">8 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Bravo</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">7 Events</span>
+            </div>
+            <div class="hof-card">
+                <div class="hof-img"></div>
+                <strong>First Last</strong><br>
+                <small>Platoon: Charlie</small><br>
+                <span style="color:var(--ohs-orange); font-weight:bold;">6 Events</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
